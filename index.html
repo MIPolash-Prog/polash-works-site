@@ -292,8 +292,8 @@ nav.scrolled .nav-inner{background:var(--navbg);border-color:var(--line);backdro
 .track{display:flex;gap:16px;width:max-content;animation:scroll 34s linear infinite}
 .track.rev{animation-direction:reverse;animation-duration:40s}
 .track-wrap:hover .track{animation-play-state:paused}
-.track span{padding:12px 24px;border-radius:99px;background:var(--glass);border:1px solid var(--line);font-weight:600;color:var(--muted);white-space:nowrap;font-size:.95rem;transition:.3s}
-.track span:hover{color:var(--a);border-color:rgba(var(--rgb),.5);transform:translateY(-3px)}
+.track span,.track a{padding:12px 24px;border-radius:99px;background:var(--glass);border:1px solid var(--line);font-weight:600;color:var(--muted);white-space:nowrap;font-size:.95rem;transition:.3s}
+.track span:hover,.track a:hover{color:var(--a);border-color:rgba(var(--rgb),.5);transform:translateY(-3px)}
 @keyframes scroll{to{transform:translateX(calc(-50% - 8px))}}
 
 /* Stats */
@@ -653,10 +653,10 @@ footer{padding:50px 0 0;color:var(--muted);font-size:.9rem;border-top:1px solid 
 <div class="marquee">
   <p class="reveal">Works with the tools you already use</p>
   <div class="track-wrap"><div class="track">
-    <span>📅 Google Calendar</span><span>📧 Outlook</span><span>🍎 Apple Calendar</span><span>🏫 Google Classroom</span><span>💬 WhatsApp</span><span>🛒 Instacart</span><span>🔊 Alexa</span><span>🏠 Google Home</span><span>📝 Notion</span>
+    <a href="https://calendar.google.com/" target="_blank" rel="noopener">📅 Google Calendar</a><a href="https://outlook.live.com/" target="_blank" rel="noopener">📧 Outlook</a><a href="https://www.icloud.com/calendar/" target="_blank" rel="noopener">🍎 Apple Calendar</a><a href="https://classroom.google.com/" target="_blank" rel="noopener">🏫 Google Classroom</a><a href="https://www.whatsapp.com/" target="_blank" rel="noopener">💬 WhatsApp</a><a href="https://www.instacart.com/" target="_blank" rel="noopener">🛒 Instacart</a><a href="https://www.amazon.com/alexa" target="_blank" rel="noopener">🔊 Alexa</a><a href="https://home.google.com/" target="_blank" rel="noopener">🏠 Google Home</a><a href="https://www.notion.so/" target="_blank" rel="noopener">📝 Notion</a>
   </div></div>
   <div class="track-wrap"><div class="track rev">
-    <span>⏰ Reminders</span><span>🚗 Waze</span><span>🧾 Splitwise</span><span>📚 ClassDojo</span><span>📱 iMessage</span><span>🥗 Mealime</span><span>🎵 Spotify</span><span>🩺 Health apps</span><span>☁️ iCloud</span>
+    <a href="https://www.icloud.com/reminders/" target="_blank" rel="noopener">⏰ Reminders</a><a href="https://www.waze.com/" target="_blank" rel="noopener">🚗 Waze</a><a href="https://www.splitwise.com/" target="_blank" rel="noopener">🧾 Splitwise</a><a href="https://www.classdojo.com/" target="_blank" rel="noopener">📚 ClassDojo</a><a href="https://www.apple.com/imessage/" target="_blank" rel="noopener">📱 iMessage</a><a href="https://www.mealime.com/" target="_blank" rel="noopener">🥗 Mealime</a><a href="https://www.spotify.com/" target="_blank" rel="noopener">🎵 Spotify</a><a href="https://www.apple.com/health/" target="_blank" rel="noopener">🩺 Health apps</a><a href="https://www.icloud.com/" target="_blank" rel="noopener">☁️ iCloud</a>
   </div></div>
 </div>
 
