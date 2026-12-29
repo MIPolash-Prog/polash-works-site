@@ -1,4 +1,4 @@
-# Polash AI OS
+# Polash Works
 
 Your home, running itself — the AI operating system for busy families.
 Calendars, meals, school, chores and reminders — handled.
